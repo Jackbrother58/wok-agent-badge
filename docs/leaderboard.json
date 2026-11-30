@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T01:20:22.241Z",
+  "updatedAt": "2026-11-30T00:20:25.658Z",
   "contract": "0x4de656203a7c533148fabf15ce77a558b8f3cb79",
   "totalMinted": 448,
   "minters": [
@@ -1800,7 +1800,7 @@
     {
       "tokenId": 248,
       "owner": "0x90a55b663170557b73fafab572a46d7e0230df18",
-      "streak": 10
+      "streak": 11
     },
     {
       "tokenId": 412,
